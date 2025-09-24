@@ -1,0 +1,33 @@
+
+    body{background:#f5f7fb;
+      font-family:'Segoe UI',Tahoma,sans-serif;}
+    header{background:linear-gradient(135deg,#162b4f,#0a58ca);
+      color:#fff;
+      padding:1rem 0;
+      position:sticky;
+      top:0;
+      z-index:1000}
+    .logo i{color:#4dabf7;
+      font-size:2rem;
+      margin-left:8px}
+    nav a{color:#fff;
+      margin:0 .5rem;
+      text-decoration:none}
+    nav a:hover{color:#4dabf7}
+    .service-card{background:#fff;
+      border-radius:10px;
+      box-shadow:0 8px 10px rgba(0,0,0,.1);
+      padding:1.5rem;
+      text-align:center;
+      transition:transform .3s}
+    .service-card:hover{transform:translateY(-5px)}
+    footer{background:#0c1e3e;color:#ccc;padding:2rem 0;text-align:center}
+    .notification{position:fixed;
+      bottom:20px;
+      left:20px;
+      background:#198754;
+      color:#fff;
+      padding:.8rem 1rem;
+      border-radius:6px;
+      display:none}
+  
